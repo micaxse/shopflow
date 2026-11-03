@@ -1,0 +1,44 @@
+[
+{
+  "directory": "/Users/macdethan/Documents/projet algo/menuProjet/cmake-build-debug",
+  "command": "/usr/bin/cc -g -std=gnu11 -arch arm64 -fcolor-diagnostics -Wall -Wextra -o CMakeFiles/menuProjet.dir/main.c.o -c \"/Users/macdethan/Documents/projet algo/menuProjet/main.c\"",
+  "file": "/Users/macdethan/Documents/projet algo/menuProjet/main.c",
+  "output": "/Users/macdethan/Documents/projet algo/menuProjet/cmake-build-debug/CMakeFiles/menuProjet.dir/main.c.o"
+},
+{
+  "directory": "/Users/macdethan/Documents/projet algo/menuProjet/cmake-build-debug",
+  "command": "/usr/bin/cc -g -std=gnu11 -arch arm64 -fcolor-diagnostics -Wall -Wextra -o CMakeFiles/menuProjet.dir/utils.c.o -c \"/Users/macdethan/Documents/projet algo/menuProjet/utils.c\"",
+  "file": "/Users/macdethan/Documents/projet algo/menuProjet/utils.c",
+  "output": "/Users/macdethan/Documents/projet algo/menuProjet/cmake-build-debug/CMakeFiles/menuProjet.dir/utils.c.o"
+},
+{
+  "directory": "/Users/macdethan/Documents/projet algo/menuProjet/cmake-build-debug",
+  "command": "/usr/bin/cc -g -std=gnu11 -arch arm64 -fcolor-diagnostics -Wall -Wextra -o CMakeFiles/menuProjet.dir/produit.c.o -c \"/Users/macdethan/Documents/projet algo/menuProjet/produit.c\"",
+  "file": "/Users/macdethan/Documents/projet algo/menuProjet/produit.c",
+  "output": "/Users/macdethan/Documents/projet algo/menuProjet/cmake-build-debug/CMakeFiles/menuProjet.dir/produit.c.o"
+},
+{
+  "directory": "/Users/macdethan/Documents/projet algo/menuProjet/cmake-build-debug",
+  "command": "/usr/bin/cc -g -std=gnu11 -arch arm64 -fcolor-diagnostics -Wall -Wextra -o CMakeFiles/menuProjet.dir/client.c.o -c \"/Users/macdethan/Documents/projet algo/menuProjet/client.c\"",
+  "file": "/Users/macdethan/Documents/projet algo/menuProjet/client.c",
+  "output": "/Users/macdethan/Documents/projet algo/menuProjet/cmake-build-debug/CMakeFiles/menuProjet.dir/client.c.o"
+},
+{
+  "directory": "/Users/macdethan/Documents/projet algo/menuProjet/cmake-build-debug",
+  "command": "/usr/bin/cc -g -std=gnu11 -arch arm64 -fcolor-diagnostics -Wall -Wextra -o CMakeFiles/menuProjet.dir/commande.c.o -c \"/Users/macdethan/Documents/projet algo/menuProjet/commande.c\"",
+  "file": "/Users/macdethan/Documents/projet algo/menuProjet/commande.c",
+  "output": "/Users/macdethan/Documents/projet algo/menuProjet/cmake-build-debug/CMakeFiles/menuProjet.dir/commande.c.o"
+},
+{
+  "directory": "/Users/macdethan/Documents/projet algo/menuProjet/cmake-build-debug",
+  "command": "/usr/bin/cc -g -std=gnu11 -arch arm64 -fcolor-diagnostics -Wall -Wextra -o CMakeFiles/menuProjet.dir/statistique.c.o -c \"/Users/macdethan/Documents/projet algo/menuProjet/statistique.c\"",
+  "file": "/Users/macdethan/Documents/projet algo/menuProjet/statistique.c",
+  "output": "/Users/macdethan/Documents/projet algo/menuProjet/cmake-build-debug/CMakeFiles/menuProjet.dir/statistique.c.o"
+},
+{
+  "directory": "/Users/macdethan/Documents/projet algo/menuProjet/cmake-build-debug",
+  "command": "/usr/bin/cc -g -std=gnu11 -arch arm64 -fcolor-diagnostics -Wall -Wextra -o CMakeFiles/menuProjet.dir/initialisation.c.o -c \"/Users/macdethan/Documents/projet algo/menuProjet/initialisation.c\"",
+  "file": "/Users/macdethan/Documents/projet algo/menuProjet/initialisation.c",
+  "output": "/Users/macdethan/Documents/projet algo/menuProjet/cmake-build-debug/CMakeFiles/menuProjet.dir/initialisation.c.o"
+}
+]
